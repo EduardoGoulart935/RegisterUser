@@ -14,7 +14,7 @@ public class UserController {
     private final UserService userService;
 
     @PostMapping
-    public ResponseEntity<Void> salvarUsuario(@RequestBody User user){
+    public ResponseEntity<Void> saveUser(@RequestBody User user){
         userService.saveUser(user);
         return ResponseEntity.ok().build();
     }

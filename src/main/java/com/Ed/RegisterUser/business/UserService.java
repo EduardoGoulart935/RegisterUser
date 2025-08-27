@@ -31,11 +31,14 @@ public class UserService {
     public void updateUserId(Integer id, User user){
         User usuarioEntity = repository.findById(id).orElseThrow(() ->
                 new RuntimeException("Usuario não encontrado"));
+
         User userUpdated = User.builder()
                 .email(user.getEmail() != null ? user.getEmail() :
                         usuarioEntity.getEmail())
+
                 .nome(user.getNome() != null ? user.getNome() :
                         usuarioEntity.getNome())
+
                 .id(usuarioEntity.getId())
                 .build();
 

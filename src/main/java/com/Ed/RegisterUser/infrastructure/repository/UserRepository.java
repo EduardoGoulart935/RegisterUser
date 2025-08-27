@@ -11,5 +11,5 @@ public interface UserRepository extends JpaRepository<User, Integer> {
     Optional<User> findByEmail(String email);
 
     @Transactional
-    void deleteByEmail(String email);
+    void deleteByEmail(String email); 
 }
